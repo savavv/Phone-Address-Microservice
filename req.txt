@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+redis>=5.0
+pydantic
+pytest
+pytest-asyncio
+httpx
+pydantic-settings
